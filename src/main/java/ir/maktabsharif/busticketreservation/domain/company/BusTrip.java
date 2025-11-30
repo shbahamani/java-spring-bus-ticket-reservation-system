@@ -33,5 +33,6 @@ public class BusTrip extends BaseModel<Long> {
     private Set<Ticket> tickets = new HashSet<>();
 
     @ManyToOne
+    @JoinColumn(nullable = false)
     private Company company;
 }
