@@ -4,10 +4,12 @@ import ir.maktabsharif.busticketreservation.domain.company.BusTrip;
 import ir.maktabsharif.busticketreservation.repository.BusTripRepository;
 import ir.maktabsharif.busticketreservation.servie.BusTripService;
 import ir.maktabsharif.busticketreservation.servie.base.BaseServiceImpl;
+import org.springframework.stereotype.Service;
 
 import java.time.LocalDate;
 import java.util.List;
 
+@Service
 public class BusTripServiceImpl extends BaseServiceImpl<BusTrip, Long, BusTripRepository> implements BusTripService {
 
     public BusTripServiceImpl(BusTripRepository repository) {

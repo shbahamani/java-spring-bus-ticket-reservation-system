@@ -5,7 +5,9 @@ import ir.maktabsharif.busticketreservation.repository.UserRepository;
 import ir.maktabsharif.busticketreservation.servie.UserService;
 import ir.maktabsharif.busticketreservation.servie.base.BaseServiceImpl;
 import jakarta.persistence.EntityNotFoundException;
+import org.springframework.stereotype.Service;
 
+@Service
 public class UserServiceImpl extends BaseServiceImpl<UserEntity, Long, UserRepository> implements UserService {
 
     public UserServiceImpl(UserRepository repository) {
