@@ -2,7 +2,7 @@ package ir.maktabsharif.busticketreservation.controller;
 
 import ir.maktabsharif.busticketreservation.dto.UserDto;
 
-import ir.maktabsharif.busticketreservation.servie.UserService;
+import ir.maktabsharif.busticketreservation.service.UserService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

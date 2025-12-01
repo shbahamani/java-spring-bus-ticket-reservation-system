@@ -1,9 +1,9 @@
-package ir.maktabsharif.busticketreservation.servie;
+package ir.maktabsharif.busticketreservation.service;
 
 import ir.maktabsharif.busticketreservation.domain.user.UserEntity;
 import ir.maktabsharif.busticketreservation.dto.UserDto;
 import ir.maktabsharif.busticketreservation.repository.UserRepository;
-import ir.maktabsharif.busticketreservation.servie.base.BaseService;
+import ir.maktabsharif.busticketreservation.service.base.BaseService;
 
 public interface UserService extends BaseService<UserEntity, Long, UserRepository> {
     UserEntity getUserByUsername(String username);

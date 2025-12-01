@@ -2,7 +2,7 @@ package ir.maktabsharif.busticketreservation.mapper;
 
 import ir.maktabsharif.busticketreservation.domain.user.UserEntity;
 import ir.maktabsharif.busticketreservation.dto.UserDto;
-import ir.maktabsharif.busticketreservation.servie.RoleService;
+import ir.maktabsharif.busticketreservation.service.RoleService;
 import org.springframework.security.crypto.password.PasswordEncoder;
 
 import java.util.HashSet;

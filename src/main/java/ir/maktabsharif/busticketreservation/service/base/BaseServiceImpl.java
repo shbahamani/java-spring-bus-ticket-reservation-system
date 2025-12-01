@@ -1,8 +1,7 @@
-package ir.maktabsharif.busticketreservation.servie.base;
+package ir.maktabsharif.busticketreservation.service.base;
 
 import ir.maktabsharif.busticketreservation.domain.base.BaseModel;
 import jakarta.persistence.EntityNotFoundException;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.io.Serializable;

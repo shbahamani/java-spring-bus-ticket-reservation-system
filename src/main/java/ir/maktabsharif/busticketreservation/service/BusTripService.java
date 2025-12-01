@@ -1,8 +1,8 @@
-package ir.maktabsharif.busticketreservation.servie;
+package ir.maktabsharif.busticketreservation.service;
 
 import ir.maktabsharif.busticketreservation.domain.company.BusTrip;
 import ir.maktabsharif.busticketreservation.repository.BusTripRepository;
-import ir.maktabsharif.busticketreservation.servie.base.BaseService;
+import ir.maktabsharif.busticketreservation.service.base.BaseService;
 
 import java.time.LocalDate;
 import java.util.List;

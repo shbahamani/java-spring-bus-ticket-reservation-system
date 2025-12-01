@@ -1,9 +1,9 @@
-package ir.maktabsharif.busticketreservation.servie.impl;
+package ir.maktabsharif.busticketreservation.service.impl;
 
 import ir.maktabsharif.busticketreservation.domain.user.Role;
 import ir.maktabsharif.busticketreservation.repository.RoleRepository;
-import ir.maktabsharif.busticketreservation.servie.RoleService;
-import ir.maktabsharif.busticketreservation.servie.base.BaseServiceImpl;
+import ir.maktabsharif.busticketreservation.service.RoleService;
+import ir.maktabsharif.busticketreservation.service.base.BaseServiceImpl;
 import jakarta.persistence.EntityNotFoundException;
 import org.springframework.stereotype.Service;
 

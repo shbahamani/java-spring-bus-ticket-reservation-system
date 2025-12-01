@@ -1,4 +1,4 @@
-package ir.maktabsharif.busticketreservation.servie.base;
+package ir.maktabsharif.busticketreservation.service.base;
 
 import ir.maktabsharif.busticketreservation.domain.base.BaseModel;
 import org.springframework.data.jpa.repository.JpaRepository;

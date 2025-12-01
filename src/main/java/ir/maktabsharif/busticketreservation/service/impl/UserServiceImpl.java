@@ -1,13 +1,13 @@
-package ir.maktabsharif.busticketreservation.servie.impl;
+package ir.maktabsharif.busticketreservation.service.impl;
 
 import ir.maktabsharif.busticketreservation.domain.user.UserEntity;
 import ir.maktabsharif.busticketreservation.dto.UserDto;
 import ir.maktabsharif.busticketreservation.exception.UserRegisterException;
 import ir.maktabsharif.busticketreservation.mapper.UserMapper;
 import ir.maktabsharif.busticketreservation.repository.UserRepository;
-import ir.maktabsharif.busticketreservation.servie.RoleService;
-import ir.maktabsharif.busticketreservation.servie.UserService;
-import ir.maktabsharif.busticketreservation.servie.base.BaseServiceImpl;
+import ir.maktabsharif.busticketreservation.service.RoleService;
+import ir.maktabsharif.busticketreservation.service.UserService;
+import ir.maktabsharif.busticketreservation.service.base.BaseServiceImpl;
 import jakarta.persistence.EntityNotFoundException;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.crypto.password.PasswordEncoder;

@@ -1,8 +1,8 @@
-package ir.maktabsharif.busticketreservation.servie;
+package ir.maktabsharif.busticketreservation.service;
 
 import ir.maktabsharif.busticketreservation.domain.user.Role;
 import ir.maktabsharif.busticketreservation.repository.RoleRepository;
-import ir.maktabsharif.busticketreservation.servie.base.BaseService;
+import ir.maktabsharif.busticketreservation.service.base.BaseService;
 
 public interface RoleService extends BaseService<Role, Long, RoleRepository> {
 

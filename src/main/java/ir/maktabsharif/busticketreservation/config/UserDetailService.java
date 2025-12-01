@@ -1,8 +1,7 @@
 package ir.maktabsharif.busticketreservation.config;
 
-import ir.maktabsharif.busticketreservation.domain.user.Role;
 import ir.maktabsharif.busticketreservation.domain.user.UserEntity;
-import ir.maktabsharif.busticketreservation.servie.UserService;
+import ir.maktabsharif.busticketreservation.service.UserService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;
 import org.springframework.security.core.userdetails.User;

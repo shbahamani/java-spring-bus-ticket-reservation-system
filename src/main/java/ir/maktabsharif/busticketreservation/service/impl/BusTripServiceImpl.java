@@ -1,9 +1,9 @@
-package ir.maktabsharif.busticketreservation.servie.impl;
+package ir.maktabsharif.busticketreservation.service.impl;
 
 import ir.maktabsharif.busticketreservation.domain.company.BusTrip;
 import ir.maktabsharif.busticketreservation.repository.BusTripRepository;
-import ir.maktabsharif.busticketreservation.servie.BusTripService;
-import ir.maktabsharif.busticketreservation.servie.base.BaseServiceImpl;
+import ir.maktabsharif.busticketreservation.service.BusTripService;
+import ir.maktabsharif.busticketreservation.service.base.BaseServiceImpl;
 import org.springframework.stereotype.Service;
 
 import java.time.LocalDate;
