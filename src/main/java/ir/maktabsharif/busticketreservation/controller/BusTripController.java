@@ -1,9 +1,7 @@
 package ir.maktabsharif.busticketreservation.controller;
 
 import ir.maktabsharif.busticketreservation.domain.company.BusTrip;
-import ir.maktabsharif.busticketreservation.dto.BusTripResponseDto;
 import ir.maktabsharif.busticketreservation.dto.SearchBusTripDto;
-import ir.maktabsharif.busticketreservation.dto.UserDto;
 import ir.maktabsharif.busticketreservation.mapper.BusTripMapper;
 import ir.maktabsharif.busticketreservation.service.BusTripService;
 import org.springframework.beans.factory.annotation.Autowired;
