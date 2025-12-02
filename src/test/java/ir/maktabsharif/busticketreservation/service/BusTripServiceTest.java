@@ -2,9 +2,6 @@ package ir.maktabsharif.busticketreservation.service;
 
 import ir.maktabsharif.busticketreservation.domain.company.BusTrip;
 import ir.maktabsharif.busticketreservation.domain.company.Company;
-import ir.maktabsharif.busticketreservation.servie.BusTripService;
-import ir.maktabsharif.busticketreservation.servie.CompanyService;
-import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
