@@ -16,7 +16,6 @@ public class Ticket extends BaseModel<Long> {
 
     private String ticketId;
 
-    @Column(unique = true)
     private String seatNumber;
 
     @Embedded

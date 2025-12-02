@@ -21,7 +21,7 @@ public class BusTrip extends BaseModel<Long> {
 
     private String busTripId;
 
-    private String origin;
+    private String departure;
 
     private String destination;
 
