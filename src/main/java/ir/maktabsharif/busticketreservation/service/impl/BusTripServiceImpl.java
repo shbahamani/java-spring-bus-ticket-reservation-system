@@ -1,6 +1,7 @@
 package ir.maktabsharif.busticketreservation.service.impl;
 
 import ir.maktabsharif.busticketreservation.domain.company.BusTrip;
+import ir.maktabsharif.busticketreservation.dto.SearchBusTripDto;
 import ir.maktabsharif.busticketreservation.repository.BusTripRepository;
 import ir.maktabsharif.busticketreservation.service.BusTripService;
 import ir.maktabsharif.busticketreservation.service.base.BaseServiceImpl;
@@ -22,9 +23,9 @@ public class BusTripServiceImpl extends BaseServiceImpl<BusTrip, Long, BusTripRe
     }
 
     @Override
-    public List<BusTrip> getSortedTrips(String origin, String destination, LocalDate departureDate) {
+    public List<BusTrip> getSortedTrips(SearchBusTripDto search) {
         return repository
-                .findByOriginAndDestinationAndDepartureDateOrderByDepartureTimeAsc
-                        (origin, destination, departureDate);
+                .findByDepartureAndDestinationAndDepartureDateOrderByDepartureTimeAsc
+                        (search.departure(), search.destination(), search.departureDate());
     }
 }

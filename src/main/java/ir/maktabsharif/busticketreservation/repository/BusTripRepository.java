@@ -7,8 +7,7 @@ import java.time.LocalDate;
 import java.util.List;
 
 public interface BusTripRepository extends JpaRepository<BusTrip, Long> {
-    List<BusTrip> findByOriginAndDestinationAndDepartureDateOrderByDepartureTimeAsc
-            (String origin,
-             String destination,
-             LocalDate departureDate);
+    List<BusTrip> findByDepartureAndDestinationAndDepartureDateOrderByDepartureTimeAsc(String departure, String destination, LocalDate departureDate);
+
+//    findByDepartureAndDestinationAndDepartureDateOrderByDepartureTimeAsc
 }

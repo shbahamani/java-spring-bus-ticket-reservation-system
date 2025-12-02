@@ -6,6 +6,8 @@ import ir.maktabsharif.busticketreservation.service.TicketService;
 import ir.maktabsharif.busticketreservation.service.base.BaseServiceImpl;
 import org.springframework.stereotype.Service;
 
+import java.util.List;
+
 @Service
 public class TicketServiceImpl extends BaseServiceImpl<Ticket, Long, TicketRepository> implements TicketService {
 
@@ -16,5 +18,10 @@ public class TicketServiceImpl extends BaseServiceImpl<Ticket, Long, TicketRepos
     @Override
     public Ticket update(Ticket ticket) {
         return null;
+    }
+
+    @Override
+    public List<Ticket> getTicketsByUsername(String username) {
+        return repository.findByPurchase_User_Username(username);
     }
 }

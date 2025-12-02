@@ -17,4 +17,9 @@ public class CompanyServiceImpl extends BaseServiceImpl<Company, Long, CompanyRe
     public Company update(Company company) {
         return null;
     }
+
+    @Override
+    public boolean companyExists(String companyName) {
+        return repository.existsByCompanyName(companyName);
+    }
 }
