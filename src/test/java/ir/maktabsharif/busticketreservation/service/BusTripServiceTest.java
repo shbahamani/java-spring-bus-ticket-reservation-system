@@ -41,7 +41,7 @@ public class BusTripServiceTest {
     void save_validEntity_returnsSavedEntity(){
         Company company = Company.builder().companyName("Iran Payam").build();
         companyService.save(company);
-        BusTrip busTrip = BusTrip.builder().origin("Tehran").destination("Ahvaz").company(company).build();
+        BusTrip busTrip = BusTrip.builder().departure("Tehran").destination("Ahvaz").company(company).build();
 
         BusTrip saved = busTripService.save(busTrip);
         assertNotNull(saved);
@@ -67,7 +67,7 @@ public class BusTripServiceTest {
         List<BusTrip> busTrips = new ArrayList<>();
 
         BusTrip trip1 = BusTrip.builder()
-                .origin("Tehran")
+                .departure("Tehran")
                 .destination("Ahvaz")
                 .departureDate(LocalDate.of(2025, 1, 12))
                 .departureTime(LocalTime.of(8, 30))
@@ -75,7 +75,7 @@ public class BusTripServiceTest {
                 .build();
 
         BusTrip trip2 = BusTrip.builder()
-                .origin("Shiraz")
+                .departure("Shiraz")
                 .destination("Tehran")
                 .departureDate(LocalDate.of(2025, 1, 15))
                 .departureTime(LocalTime.of(19, 0))
@@ -83,7 +83,7 @@ public class BusTripServiceTest {
                 .build();
 
         BusTrip trip3 = BusTrip.builder()
-                .origin("Isfahan")
+                .departure("Isfahan")
                 .destination("Mashhad")
                 .departureDate(LocalDate.of(2025, 1, 20))
                 .departureTime(LocalTime.of(14, 15))
@@ -91,7 +91,7 @@ public class BusTripServiceTest {
                 .build();
 
         BusTrip trip4 = BusTrip.builder()
-                .origin("Tabriz")
+                .departure("Tabriz")
                 .destination("Tehran")
                 .departureDate(LocalDate.of(2025, 1, 18))
                 .departureTime(LocalTime.of(22, 45))
