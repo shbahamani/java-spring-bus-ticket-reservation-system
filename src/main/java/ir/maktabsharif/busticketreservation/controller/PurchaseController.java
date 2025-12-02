@@ -1,10 +1,7 @@
 package ir.maktabsharif.busticketreservation.controller;
 
 import ir.maktabsharif.busticketreservation.dto.PurchaseDto;
-import ir.maktabsharif.busticketreservation.service.BusTripService;
 import ir.maktabsharif.busticketreservation.service.PurchaseService;
-import ir.maktabsharif.busticketreservation.service.TicketService;
-import ir.maktabsharif.busticketreservation.service.UserService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.core.Authentication;
 import org.springframework.stereotype.Controller;
