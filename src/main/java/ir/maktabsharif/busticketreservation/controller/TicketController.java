@@ -42,6 +42,7 @@ public class TicketController {
 
     @GetMapping("/{id}")
     public String getTicket(Model model,
+                            Authentication authentication,
                             @PathVariable Long id,
                             @RequestParam(defaultValue = "") String action) {
         if (action.equals("delete")) {
